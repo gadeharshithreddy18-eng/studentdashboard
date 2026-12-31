@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Engineering Portfolio</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f3ec;
+    color: #17243b;
+    transition: 0.3s;
+}
+
+#mode {
+    position: absolute;
+    opacity: 0;
+}
+
+#mode:checked ~ .site {
+    background: #111827;
+    color: white;
+}
+
+.site {
+    min-height: 100vh;
+    transition: 0.3s;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 22px 7%;
+    background: #17243b;
+    color: white;
+    box-shadow: 0 6px 20px #0003;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #ffad55;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+}
+
+nav a:hover {
+    color: #ffad55;
+}
+
+.mode-button, .btn {
+    background: #ed812d;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 25px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 45px;
+    padding: 60px 7%;
+}
+
+.intro {
+    max-width: 520px;
+}
+
+.intro h1 {
+    font-size: clamp(40px, 6vw, 72px);
+    margin: 15px 0;
+}
+
+.intro h2 {
+    color: #ed812d;
+    margin-bottom: 18px;
+}
+
+p {
+    line-height: 1.7;
+}
+
+.btn {
+    margin-top: 22px;
+    box-shadow: 0 6px 15px #ed812d55;
+}
+
+.photo-frame {
+    width: 310px;
+    height: 310px;
+    padding: 9px;
+    border-radius: 50%;
+    background: conic-gradient(#ed812d, #17243b, #ffcf85, #ed812d);
+    box-shadow: 0 20px 40px #0005;
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+}
+
+section {
+    padding: 45px 7%;
+}
+
+h2.heading {
+    font-size: 32px;
+    margin-bottom: 25px;
+    border-left: 6px solid #ed812d;
+    padding-left: 15px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+}
+
+.card {
+    background: white;
+    color: #17243b;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 10px 25px #0002;
+    border-top: 5px solid #ed812d;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 30px #0003;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+    font-size: 22px;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+details p {
+    margin-top: 14px;
+}
+
+footer {
+    text-align: center;
+    background: #17243b;
+    color: white;
+    padding: 25px;
+}
+
+@media (max-width: 650px) {
+    .hero {
+        text-align: center;
+    }
+
+    .photo-frame {
+        width: 230px;
+        height: 230px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+}
+</style>
+</head>
+
+<body>
+<input type="checkbox" id="mode">
+
+<div class="site">
+    <nav>
+        <div class="logo">My Portfolio</div>
+        <div>
+            <a href="#profile">Profile</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <label for="mode" class="mode-button">
+            Dark / Light
+        </label>
+    </nav>
+
+    <header class="hero" id="profile">
+        <div class="intro">
+            <p>WELCOME TO MY PORTFOLIO</p>
+            <h1> Name:G.Harshith Reddy </h1>
+            <h2>Computer Science Engineering Student</h2>
+            <p>
+                I am a first-year engineering student at KL University.
+                I am learning programming, web development and IoT.
+                I enjoy building websites and learning new technologies.
+            </p>
+            <a class="btn" href="#skills">Explore Skills</a>
+        </div>
+
+        <div class="photo-frame">
+            <img src="Harshith.jpg" alt="My profile photo">
+        </div>
+    </header>
+
+    <section id="education">
+        <h2 class="heading">Education</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>School</h3>
+                <p>S.T. Paul's High School</p>
+                <p>Secondary Education</p>
+            </div>
+
+            <div class="card">
+                <h3>Junior College</h3>
+                <p>sri chaitanya junior college</p>
+                <p>Intermediate Education</p>
+            </div>
+
+            <div class="card">
+                <h3>KL University</h3>
+                <p>B.Tech – Computer Science Engineering</p>
+                <p>First Year | 2026 Batch</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2 class="heading">Technical Skills</h2>
+        <p>Click each skill to see its description.</p>
+        <br>
+
+        <div class="cards">
+            <details class="card">
+                <summary>Java</summary>
+                <p>Learning classes, objects, inheritance and OOP concepts.</p>
+            </details>
+
+            <details class="card">
+                <summary>HTML</summary>
+                <p>Creating web pages using headings, forms, tables and links.</p>
+            </details>
+
+            <details class="card">
+                <summary>CSS</summary>
+                <p>Designing websites using colors, layouts, shadows and animations.</p>
+            </details>
+
+            <details class="card">
+                <summary>C++</summary>
+                <p>Learning programming basics, conditions and loops.</p>
+            </details>
+
+            <details class="card">
+                <summary>javascript</summary>
+                <p>to make web pages interactive and build full-stack web, mobile, and desktop applications</p>
+            </details>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2 class="heading">Projects</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Building a Website</h3>
+                <p>
+                    Creating a website using HTML and CSS
+                    with navigation, layouts and attractive designs.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Creating a Portfolio</h3>
+                <p>
+                    Creating a personal portfolio to display
+                    my profile, education and technical skills.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="heading"><Contact:8897297908></h2>
+        <div class="card">
+            <p>Email:gadeharshithreddy2@gamil.com</p>
+            <p>University: KL University</p>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 | My Engineering Portfolio
+    </footer>
+</div>
+</body>
+</html>
